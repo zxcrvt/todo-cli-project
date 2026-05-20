@@ -1,0 +1,10 @@
+# Файлы базы данных
+tasks.json
+test_tasks.json
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Настройки среды разработки PyCharm
+.idea/
